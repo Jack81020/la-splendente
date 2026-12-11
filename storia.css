@@ -1,0 +1,41 @@
+.history-page { scroll-snap-type: none; }
+.history { max-width: 74rem; }
+.history-hero { display: grid; grid-template-columns: minmax(0, 1fr) 15rem; align-items: center; gap: 4rem; padding-block: clamp(4rem, 9vw, 8rem); }
+.history h1 { margin: 0; font-size: clamp(2.5rem, 4.8vw, 4.5rem); font-weight: 600; line-height: 1.1; letter-spacing: -0.05em; }
+.history h1 span { color: var(--blue); }
+.history-lead { max-width: 37rem; margin: 2rem 0 0; color: var(--muted); font-size: 1.25rem; line-height: 1.65; }
+.history-emblem { width: 100%; }
+.history-chapter { display: grid; grid-template-columns: 10rem minmax(0, 1fr); gap: 3rem; padding-block: 3rem; border-top: 1px solid #e9eaed; }
+.history-date { margin: 0; color: var(--blue); font-size: 2rem; font-weight: 500; line-height: 1.25; letter-spacing: -0.035em; }
+.history-chapter:nth-child(2) .history-date { color: var(--teal); }
+.history-chapter:nth-child(3) .history-date { color: var(--green); }
+.history h2 { margin: 0 0 1.25rem; font-size: clamp(1.75rem, 2.8vw, 2.5rem); font-weight: 600; line-height: 1.2; letter-spacing: -0.035em; }
+.history-chapter p:not(.history-date), .history-outlook > p:not(.eyebrow) { max-width: 46rem; margin: 0 0 1rem; color: #626268; font-size: 1.125rem; line-height: 1.8; }
+.history-chapter p:last-child { margin-bottom: 0; }
+.history-services { display: flex; flex-wrap: wrap; gap: 1rem 2rem; margin-top: 2rem; }
+.history-services a { padding-block: 0.5rem; font-weight: 500; text-decoration-thickness: 1px; text-underline-offset: 0.4em; color: var(--blue); }
+.history-services a:nth-child(2) { color: var(--teal); }
+.history-services a:nth-child(3) { color: var(--orange); }
+.history-services a:nth-child(4) { color: var(--green); }
+.history-photo { margin: 2rem 0 0; }
+.history-photo img { width: 100%; height: auto; max-height: 36rem; aspect-ratio: 2 / 1; object-fit: cover; border-radius: 0.75rem; }
+.history-photo figcaption { margin-top: 0.875rem; color: var(--muted); font-size: 0.9375rem; line-height: 1.5; }
+.history-outlook { max-width: 46rem; padding-block: clamp(4rem, 8vw, 7rem); margin-left: 13rem; }
+.history-contact { display: inline-block; margin-top: 1rem; padding-block: 0.75rem; color: var(--blue); font-size: 1.0625rem; font-weight: 500; text-decoration-thickness: 1px; text-underline-offset: 0.35em; }
+.history-page .site-footer { scroll-snap-align: none; }
+@media (max-width: 64rem) {
+  .history-hero { grid-template-columns: minmax(0, 1fr) 11rem; gap: 2rem; }
+  .history-chapter { grid-template-columns: 7rem minmax(0, 1fr); gap: 2rem; }
+  .history-outlook { margin-left: 9rem; }
+}
+@media (max-width: 47.5rem) {
+  .history-hero { display: block; padding-block: 3rem; }
+  .history-emblem { display: none; }
+  .history-lead { font-size: 1.125rem; margin-top: 1.5rem; }
+  .history-chapter { grid-template-columns: minmax(0, 1fr); gap: 1rem; padding-block: 2.5rem; }
+  .history-date { font-size: 1.5rem; }
+  .history-chapter p:not(.history-date), .history-outlook > p:not(.eyebrow) { font-size: 1rem; }
+  .history-photo { margin-top: 0.5rem; }
+  .history-photo img { aspect-ratio: 4 / 3; }
+  .history-outlook { margin-left: 0; }
+}

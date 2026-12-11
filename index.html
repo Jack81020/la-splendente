@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="La Splendente: pulizie, cura dei pavimenti, lavaggio fotovoltaico e giardinaggio a Chions (PN). Pulito a 360 gradi.">
+    <title>La Splendente — Pulito a 360 gradi</title>
+    <link rel="icon" href="assets/favicon.png?v=2" type="image/png" sizes="64x64">
+    <link rel="stylesheet" href="styles.css">
+    <script src="menu.js" defer></script>
+    <script src="gallery-data.js" defer></script>
+    <script src="script.js" defer></script>
+    <script src="gallery.js" defer></script>
+  </head>
+  <body id="inizio" data-active-service="pulizie">
+    <a class="skip-link" href="#contenuto">Vai al contenuto</a>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="brand" href="#inizio" aria-label="La Splendente, inizio pagina">
+          <img class="brand__symbol" src="assets/emblema.png" width="800" height="800" alt="">
+          <img class="brand__name" src="assets/logotipo.png" width="900" height="245" alt="La Splendente — Pulito a 360 gradi">
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" hidden>
+          <span data-menu-label>Menu</span>
+          <span class="menu-toggle__icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+        <nav id="main-nav" class="main-nav" aria-label="Navigazione principale">
+          <a href="storia.html">La nostra storia</a>
+          <a href="#servizi">Servizi</a>
+          <a href="#contatti">Contatti</a>
+        </nav>
+      </div>
+    </header>
+    <main id="contenuto">
+      <h1 class="visually-hidden">La Splendente — i nostri servizi</h1>
+      <div id="servizi" class="experience container">
+        <aside class="wheel-column" aria-label="Esplora i nostri servizi">
+          <div class="wheel-stage">
+            <nav class="service-wheel" aria-label="Scegli un servizio">
+              <div class="wheel-rotor">
+                <a class="wheel-link wheel-link--cleaning is-active" href="#pulizie" data-service="pulizie" data-label="Pulizie" aria-label="Pulizie" aria-current="location">
+                  <img src="assets/rombo-pulizie.png" width="489" height="489" alt="" fetchpriority="high">
+                </a>
+                <a class="wheel-link wheel-link--floors" href="#pavimenti" data-service="pavimenti" data-label="Pavimenti" aria-label="Pavimenti">
+                  <img src="assets/rombo-pavimenti.png" width="489" height="489" alt="">
+                </a>
+                <a class="wheel-link wheel-link--solar" href="#fotovoltaico" data-service="fotovoltaico" data-label="Fotovoltaico" aria-label="Fotovoltaico">
+                  <img src="assets/rombo-fotovoltaico.png" width="489" height="489" alt="">
+                </a>
+                <a class="wheel-link wheel-link--garden" href="#verde" data-service="verde" data-label="Verde" aria-label="Verde">
+                  <img src="assets/rombo-verde.png" width="489" height="489" alt="">
+                </a>
+              </div>
+            </nav>
+          </div>
+        </aside>
+        <div class="service-story">
+          <section id="pulizie" class="service-section service-section--cleaning" data-service-section aria-labelledby="pulizie-title">
+            <div class="service-section__inner">
+              <p class="eyebrow">La cura giusta per ogni spazio.</p>
+              <h2 id="pulizie-title">Pulizie.</h2>
+              <p class="service-intro">Ambienti in ordine,<br>ogni giorno.</p>
+              <p class="service-description">Pulizie civili e industriali, dalla cura periodica degli spazi di lavoro agli interventi approfonditi dopo un cantiere. Attività e frequenza si definiscono in base all’ambiente e alle sue esigenze.</p>
+              <dl class="service-details">
+                <div><dt>Uffici e ambienti di lavoro</dt><dd>Pulizie programmate di uffici e spazi professionali.</dd></div>
+                <div><dt>Condomini</dt><dd>Lavaggio cadenzato di scale e parti comuni.</dd></div>
+                <div><dt>Fine cantiere</dt><dd>Pulizia degli ambienti al termine di lavori di costruzione o ristrutturazione.</dd></div>
+              </dl>
+            </div>
+            <aside class="service-gallery" data-service-gallery="pulizie" data-gallery-label="Pulizie" aria-labelledby="gallery-pulizie-title">
+              <div class="gallery-panel">
+                <div class="gallery-heading">
+                  <h3 id="gallery-pulizie-title">Lavori di pulizia</h3>
+                  <p class="gallery-summary" data-gallery-summary></p>
+                </div>
+                <div class="gallery-grid" data-gallery-preview aria-label="Foto di Pulizie"></div>
+                <p class="gallery-empty" data-gallery-empty hidden>Nuove foto in arrivo.</p>
+                <button class="gallery-browse" type="button" data-gallery-browse disabled>Sfoglia tutte</button>
+              </div>
+            </aside>
+          </section>
+          <section id="pavimenti" class="service-section service-section--floors" data-service-section aria-labelledby="pavimenti-title">
+            <div class="service-section__inner">
+              <p class="eyebrow">Una cura diversa per ogni materiale.</p>
+              <h2 id="pavimenti-title">Pavimenti.</h2>
+              <p class="service-intro">La bellezza è<br>anche sotto i piedi.</p>
+              <p class="service-description">Pulizia, trattamento e lucidatura delle superfici, con interventi da scegliere in base al materiale e al suo stato. Per pavimenti interni ed esterni.</p>
+              <dl class="service-details">
+                <div><dt>Cotto e pietra naturale</dt><dd>Pulizia e trattamento di cotto, marmo, travertino, granito, pietra serena, porfido, quarzite e ardesia.</dd></div>
+                <div><dt>Lucidatura</dt><dd>Lucidatura di pavimenti in cemento, marmo e parquet.</dd></div>
+                <div><dt>Interni ed esterni</dt><dd>Cura delle superfici negli ambienti interni e negli spazi all’aperto.</dd></div>
+              </dl>
+            </div>
+            <aside class="service-gallery" data-service-gallery="pavimenti" data-gallery-label="Pavimenti" aria-labelledby="gallery-pavimenti-title">
+              <div class="gallery-panel">
+                <div class="gallery-heading">
+                  <h3 id="gallery-pavimenti-title">Pavimenti trattati</h3>
+                  <p class="gallery-summary" data-gallery-summary></p>
+                </div>
+                <div class="gallery-grid" data-gallery-preview aria-label="Foto di Pavimenti"></div>
+                <p class="gallery-empty" data-gallery-empty hidden>Nuove foto in arrivo.</p>
+                <button class="gallery-browse" type="button" data-gallery-browse disabled>Sfoglia tutte</button>
+              </div>
+            </aside>
+          </section>
+          <section id="fotovoltaico" class="service-section service-section--solar" data-service-section aria-labelledby="fotovoltaico-title">
+            <div class="service-section__inner">
+              <p class="eyebrow">Attenzione a ogni pannello.</p>
+              <h2 id="fotovoltaico-title">Fotovoltaico.</h2>
+              <p class="service-intro">Il sole fa la sua parte.<br>Noi ci prendiamo cura del resto.</p>
+              <p class="service-description">Lavaggio degli impianti fotovoltaici con attrezzature dedicate. L’intervento viene valutato in base alla disposizione dei pannelli e alle caratteristiche dell’impianto.</p>
+              <dl class="service-details">
+                <div><dt>Impianti domestici</dt><dd>Lavaggio di pannelli fotovoltaici a servizio delle abitazioni.</dd></div>
+                <div><dt>Impianti industriali</dt><dd>Pulizia di impianti fotovoltaici su edifici e strutture industriali.</dd></div>
+              </dl>
+            </div>
+            <aside class="service-gallery" data-service-gallery="fotovoltaico" data-gallery-label="Fotovoltaico" aria-labelledby="gallery-fotovoltaico-title">
+              <div class="gallery-panel">
+                <div class="gallery-heading">
+                  <h3 id="gallery-fotovoltaico-title">Impianti fotovoltaici</h3>
+                  <p class="gallery-summary" data-gallery-summary></p>
+                </div>
+                <div class="gallery-grid" data-gallery-preview aria-label="Foto di Fotovoltaico"></div>
+                <p class="gallery-empty" data-gallery-empty hidden>Nuove foto in arrivo.</p>
+                <button class="gallery-browse" type="button" data-gallery-browse disabled>Sfoglia tutte</button>
+              </div>
+            </aside>
+          </section>
+          <section id="verde" class="service-section service-section--garden" data-service-section aria-labelledby="verde-title">
+            <div class="service-section__inner">
+              <p class="eyebrow">La cura continua anche fuori.</p>
+              <h2 id="verde-title">Verde.</h2>
+              <p class="service-intro">Spazio alla natura.<br>Con la giusta attenzione.</p>
+              <p class="service-description">Giardinaggio e manutenzione delle aree verdi, con attività da programmare in base alle piante, agli spazi e alla stagione.</p>
+              <dl class="service-details">
+                <div><dt>Giardinaggio</dt><dd>Cura e manutenzione di giardini e aree verdi.</dd></div>
+                <div><dt>Sfalci e potature</dt><dd>Taglio dell’erba e potatura delle piante.</dd></div>
+                <div><dt>Trattamenti fitosanitari</dt><dd>Interventi dedicati alla cura e alla protezione delle piante.</dd></div>
+              </dl>
+            </div>
+            <aside class="service-gallery" data-service-gallery="verde" data-gallery-label="Verde" aria-labelledby="gallery-verde-title">
+              <div class="gallery-panel">
+                <div class="gallery-heading">
+                  <h3 id="gallery-verde-title">Cura del verde</h3>
+                  <p class="gallery-summary" data-gallery-summary></p>
+                </div>
+                <div class="gallery-grid" data-gallery-preview aria-label="Foto di Verde"></div>
+                <p class="gallery-empty" data-gallery-empty hidden>Nuove foto in arrivo.</p>
+                <button class="gallery-browse" type="button" data-gallery-browse disabled>Sfoglia tutte</button>
+              </div>
+            </aside>
+          </section>
+          <section id="contatti" class="contact" aria-labelledby="contact-title">
+            <p class="eyebrow">La Splendente · Chions (PN)</p>
+            <h2 id="contact-title">Parliamone.</h2>
+            <p>Raccontaci di cosa hai bisogno.<br>Troviamo insieme il prossimo intervento.</p>
+            <a class="contact__phone" href="tel:+390434648703">0434 648703</a>
+          </section>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer container">
+      <span>La Splendente</span><span>Chions (PN)</span><span>Privacy</span>
+    </footer>
+    <dialog id="gallery-dialog" class="gallery-dialog" aria-labelledby="gallery-dialog-title">
+      <div class="gallery-dialog__surface">
+        <header class="gallery-dialog__header">
+          <h2 id="gallery-dialog-title">I nostri lavori</h2>
+          <button class="gallery-close" type="button" data-gallery-close aria-label="Chiudi la galleria">×</button>
+        </header>
+        <div class="gallery-browser" data-gallery-browser>
+          <p class="gallery-result-count" data-gallery-result-count aria-live="polite"></p>
+          <div class="gallery-all-grid" data-gallery-all-grid></div>
+        </div>
+        <div class="gallery-viewer" data-gallery-viewer hidden>
+          <div class="viewer-toolbar">
+            <button type="button" class="gallery-text-button" data-gallery-back>Tutte le foto</button>
+            <button type="button" class="gallery-text-button" data-gallery-zoom aria-pressed="false">Ingrandisci</button>
+          </div>
+          <div class="viewer-stage" data-viewer-stage tabindex="0" role="region" aria-label="Foto ingrandita; usa Ingrandisci per esplorare i dettagli">
+            <img data-viewer-image alt="">
+          </div>
+          <div class="viewer-caption">
+            <p data-viewer-caption></p>
+            <p data-viewer-count aria-live="polite" aria-atomic="true"></p>
+          </div>
+          <nav class="viewer-navigation" aria-label="Navigazione delle fotografie">
+            <button type="button" data-gallery-previous>Precedente</button>
+            <button type="button" data-gallery-next>Successiva</button>
+          </nav>
+        </div>
+      </div>
+    </dialog>
+    <a class="booking-button" href="tel:+390434648703" aria-label="Prenota ora un appuntamento, chiama 0434 648703">Prenota ora un appuntamento</a>
+  </body>
+</html>
